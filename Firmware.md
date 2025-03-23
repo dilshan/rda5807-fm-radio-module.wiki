@@ -2,8 +2,8 @@
 
 Following software and hardware components are necessary to compile the FM stereo receiver module firmware:
 
-* ST-LINK/V2 USB debugger / programmer.
-* 2.54mm 4 pin pogo probe cable / adapter.
+* [ST-LINK/V2 USB debugger / programmer](https://s.click.aliexpress.com/e/_oBsVz8j).
+* [2.54mm 4 pin pogo probe cable / adapter](https://s.click.aliexpress.com/e/_oBPoMa7).
 * [SDCC (Small Device C Compiler)](http://sdcc.sourceforge.net/) 3.8 or newer version.
 * [stm8flash](https://github.com/vdudouyt/stm8flash) utility.
 
